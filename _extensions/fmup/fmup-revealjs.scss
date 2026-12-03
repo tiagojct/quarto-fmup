@@ -364,6 +364,14 @@ $code-block-font-size:          0.7em;
   text-align: center !important;
 }
 
+// A deck without `footer:` still gets an empty `.footer` div from
+// Quarto. Its height is then only the padding, so the border-top
+// falls through the slide number. Draw no rule when there is no text.
+.reveal .footer:not(:has(*)) {
+  border-top: none;
+  background: transparent;
+}
+
 .reveal .footer a {
   color: $fmup-text-muted;
 }

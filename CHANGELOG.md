@@ -7,6 +7,12 @@ and the project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.
 
 ## [Unreleased]
 
+## [1.5.3] - 2026-12-03
+
+### Fixed
+
+- Reveal.js: a deck without `footer:` no longer shows a rule through the slide number. Quarto adds an empty footer div; the theme now draws no border or background on it.
+
 ## [1.5.2] - 2026-11-08
 
 ### Added
@@ -492,7 +498,8 @@ and the project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.
 ## [1.0.0] - 2025
 - Initial release: `fmup-html`, `fmup-revealjs`, `fmup-typst` formats.
 
-[Unreleased]: https://github.com/tiagojct/quarto-fmup/compare/v1.5.2...HEAD
+[Unreleased]: https://github.com/tiagojct/quarto-fmup/compare/v1.5.3...HEAD
+[1.5.3]:  https://github.com/tiagojct/quarto-fmup/releases/tag/v1.5.3
 [1.5.2]:  https://github.com/tiagojct/quarto-fmup/releases/tag/v1.5.2
 [1.5.1]:  https://github.com/tiagojct/quarto-fmup/releases/tag/v1.5.1
 [1.5.0]:  https://github.com/tiagojct/quarto-fmup/releases/tag/v1.5.0
