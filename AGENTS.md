@@ -136,8 +136,8 @@ Two responsibilities, both gated on user opt-in:
 
 Three families ship inside the extension, all SIL OFL 1.1:
 
-- **Inter** (Rasmus Andersson) — default body / heading font since v1.3.0.
-- **Atkinson Hyperlegible Next** (Braille Institute) — bundled as a low-vision opt-in. Activate via `fmup-variables-atkinson.scss` (HTML/reveal) or `mainfont: "Atkinson Hyperlegible Next"` (Typst).
+- **Atkinson Hyperlegible Next** (Braille Institute) — default body / heading font since v1.6.0, in every format including the PowerPoint template. `fmup-variables-atkinson.scss` is kept only for compatibility.
+- **Inter** (Rasmus Andersson) — fallback body font; it was the default from v1.3.0 to v1.5.x.
 - **Geist Mono** (Vercel) — monospace for code, slide numbers, footer.
 
 For HTML/reveal: base64 variable woff2 inlined in `fmup-fonts.css` (latin subset only; pt-PT + en covered by U+0000-00FF). Five `@font-face` blocks: Inter normal + italic, Atkinson normal + italic, Geist Mono.

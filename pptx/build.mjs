@@ -24,7 +24,7 @@ const C = {
   dark2: "242424",
   chart: ["1A1A1A", "FFCD00", "0072B2", "D55E00", "56B4E9", "CC79A7"],
 };
-const SANS = "Inter";
+const SANS = "Atkinson Hyperlegible Next";
 const MONO = "Geist Mono";
 const W = 13.333;
 const H = 7.5;
@@ -61,7 +61,7 @@ const footer = (dark = false, fill) => {
         text: t,
         options: {
           x: W - M - tileW - 0.3 - 3.2, y: BAND_Y + BAND_H / 2 + dy, w: 3.2, h: 0.2,
-          fontFace: SANS, fontSize: 8, bold, color, charSpacing: 1, align: "right", valign: "middle", margin: 0,
+          fontFace: SANS, fontSize: 8, bold, color, align: "right", valign: "middle", margin: 0,
         },
       },
     })),
@@ -432,7 +432,7 @@ async function postProcess(buf, { template }) {
   const zip = await JSZip.loadAsync(buf);
   const names = Object.keys(zip.files);
 
-  // Theme: FMUP colour scheme and Inter as theme font.
+  // Theme: FMUP colour scheme and Atkinson Hyperlegible Next as theme font.
   for (const n of names.filter((n) => /^ppt\/theme\/theme\d+\.xml$/.test(n))) {
     let x = await zip.file(n).async("string");
     x = x.replace(/<a:clrScheme name="[^"]*">[\s\S]*?<\/a:clrScheme>/, () => {

@@ -7,6 +7,11 @@ and the project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.
 
 ## [Unreleased]
 
+### Changed
+
+- Atkinson Hyperlegible Next replaces Inter as the default font in all formats: HTML, Reveal.js, Typst (`mainfont`, `sansfont`) and the PowerPoint template. Inter stays in the CSS stack as a fallback. `fmup-variables-atkinson.scss` is now redundant and kept for compatibility.
+- PowerPoint template: the footer text ("FACULDADE DE MEDICINA", "UNIVERSIDADE DO PORTO") has no extra letter spacing.
+
 ## [1.5.3] - 2026-12-03
 
 ### Fixed

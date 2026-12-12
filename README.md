@@ -1,7 +1,7 @@
 # quarto-fmup
 
 The Faculty of Medicine of the University of Porto (FMUP) visual identity
-for Quarto — yellow `#FFCD00` + black + Inter (with Atkinson
+for Quarto — yellow `#FFCD00` + black + Atkinson Hyperlegible Next (with Inter
 Hyperlegible Next bundled as an opt-in for low-vision contexts), ready
 for **websites**, **books**, and **reveal.js presentations**.
 
@@ -25,7 +25,7 @@ quarto add tiagojct/quarto-fmup
 ```
 
 When prompted, type `y` to trust the extension. That's it. The
-fonts (Inter + Geist Mono by default; Atkinson Hyperlegible Next
+fonts (Atkinson Hyperlegible Next + Geist Mono by default; Inter
 bundled as an opt-in) ship embedded inside the extension — no
 Google Fonts request, no system install needed.
 
@@ -75,7 +75,7 @@ A PowerPoint template with the same palette and fonts lives in `pptx/`:
 - `pptx/fmup-modelo.potx`: the template (22 layouts, 16:9, no slides, official logos from `logos/`).
 - `pptx/fmup-exemplo.pptx`: an example deck that uses every layout.
 
-Install Inter and Geist Mono before you open it (the TTF files are in
+Install Atkinson Hyperlegible Next and Geist Mono before you open it (the TTF files are in
 `_extensions/fmup/fonts/`). See `docs/formats/powerpoint.qmd`.
 
 ## Examples
@@ -151,7 +151,7 @@ Theme by **Tiago Jacinto**, Faculdade de Medicina da Universidade do
 Porto. Extracted from
 [`tiagojct/fmup-ia`](https://github.com/tiagojct/fmup-ia).
 
-- [Inter](https://rsms.me/inter/) © Rasmus Andersson (SIL Open Font License) — default body font.
+- [Inter](https://rsms.me/inter/) © Rasmus Andersson (SIL Open Font License) — fallback body font (default from v1.3.0 to v1.5.x).
 - [Atkinson Hyperlegible Next](https://www.brailleinstitute.org/freefont)
   © Braille Institute (SIL Open Font License) — bundled as a low-vision opt-in.
 - [Geist Mono](https://vercel.com/font) © Vercel (SIL Open Font License).

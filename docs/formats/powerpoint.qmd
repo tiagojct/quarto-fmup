@@ -17,7 +17,7 @@ O modelo PowerPoint usa a mesma paleta e as mesmas fontes que os formatos Quarto
 ## Instalar as fontes
 
 1. Abra a pasta `_extensions/fmup/fonts/`.
-2. Instale `Inter-Regular.ttf`, `Inter-Bold.ttf`, `Inter-Italic.ttf` e `Inter-BoldItalic.ttf`.
+2. Instale `AtkinsonHyperlegibleNext-Regular.ttf`, `AtkinsonHyperlegibleNext-Bold.ttf`, `AtkinsonHyperlegibleNext-Italic.ttf` e `AtkinsonHyperlegibleNext-BoldItalic.ttf`.
 3. Instale `GeistMono-Regular.ttf`.
 4. Reinicie o PowerPoint.
 

@@ -41,7 +41,7 @@ contributes:
       # Open Graph + Twitter Card defaults are injected by fmup.lua
       # (registered under common.filters above) using each page's
       # title / description / lang / author from the frontmatter.
-      mainfont: "Inter, Atkinson Hyperlegible Next, system-ui, sans-serif"
+      mainfont: "Atkinson Hyperlegible Next, Inter, system-ui, sans-serif"
       monofont: "Geist Mono, ui-monospace, Menlo, monospace"
       code-copy: true
       code-overflow: wrap
@@ -68,7 +68,7 @@ contributes:
       # but the dark .theme stays shippable for users who set
       # highlight-style: fmup-highlight-dark.theme explicitly.
       highlight-style: fmup-highlight.theme
-      mainfont: "Inter, Atkinson Hyperlegible Next, system-ui, sans-serif"
+      mainfont: "Atkinson Hyperlegible Next, Inter, system-ui, sans-serif"
       monofont: "Geist Mono, ui-monospace, Menlo, monospace"
       slide-number: c/t
       slide-level: 2
@@ -95,8 +95,8 @@ contributes:
       max-scale: 2.0
     typst:
       papersize: a4
-      mainfont: "Inter"
-      sansfont: "Inter"
+      mainfont: "Atkinson Hyperlegible Next"
+      sansfont: "Atkinson Hyperlegible Next"
       monofont: "Geist Mono"
       # Quarto's Typst template uses `codefont` (not `monofont`) to
       # populate `show raw: set text(font: codefont)`. Without this

@@ -1,9 +1,9 @@
 // FMUP design tokens - Atkinson Hyperlegible Next opt-in.
 //
-// Since v1.3.0 the default body font is Inter. Append this partial
-// to the theme: chain to flip the default back to Atkinson
-// Hyperlegible Next - the typeface designed by the Braille Institute
-// for users with low vision.
+// Since v1.6.0 Atkinson Hyperlegible Next is the default body font,
+// so this partial is no longer needed. It is kept so that projects
+// which list it in their theme: chain still render. (From v1.3.0 to
+// v1.5.x the default was Inter and this partial switched to Atkinson.)
 //
 // Atkinson Hyperlegible Next TTFs ship in _extensions/<org>/fmup/fonts/
 // and the variable woff2 payload is embedded in fmup-fonts.css, so
