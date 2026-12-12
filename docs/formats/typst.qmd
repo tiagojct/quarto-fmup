@@ -8,7 +8,7 @@ description: "PDF institucional via Typst."
 | Opção | Valor |
 |---|---|
 | `papersize` | `a4` |
-| `mainfont` / `sansfont` | Inter |
+| `mainfont` / `sansfont` | Atkinson Hyperlegible Next |
 | `monofont` | Geist Mono |
 | `fontsize` | `11pt` |
 | `margin.x` / `margin.y` | `2.5cm` / `2.5cm` |
@@ -27,8 +27,8 @@ O ficheiro `fmup-typst.typ` (carregado via `include-in-header`) traz:
 
 ## Carregamento das fontes
 
-Desde a v1.2.1 o extension envia as TTFs estáticas do **Inter** +
-**Geist Mono** (4 weights de cada) em
+Desde a v1.2.1 o extension envia as TTFs estáticas de **Atkinson
+Hyperlegible Next**, **Inter** e **Geist Mono** em
 `_extensions/fmup/fonts/` e declara `font-paths: [fonts]`. O Typst
 resolve esta path automaticamente, mesmo com install
 `<org>/<name>`-prefixado via `quarto add`. Não é preciso instalar

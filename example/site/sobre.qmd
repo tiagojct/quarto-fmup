@@ -20,8 +20,8 @@ derivados, usados para superfícies, fronteiras e texto auxiliar.
 
 | Família | Uso |
 |---------|-----|
-| Inter | Corpo, títulos, navegação (default) |
-| Atkinson Hyperlegible Next | Opt-in para contextos de baixa visão |
+| Atkinson Hyperlegible Next | Corpo, títulos, navegação (default) |
+| Inter | Alternativa na lista de fontes |
 | Geist Mono | Código, _slide numbers_ |
 
 Todas são _open-source_ (SIL OFL 1.1) e ficam embutidas em base64 no

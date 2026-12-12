@@ -7,8 +7,8 @@ description: "Decisões WCAG-baseadas e checklist para conteúdo."
 
 | Decisão | Razão |
 |---|---|
-| Tipografia Inter (default) | Sans-serif desenhada por Rasmus Andersson para legibilidade em ecrãs e UIs (default em GitHub, Figma, Microsoft Edge). Eixo opsz de optical sizing; altura-x alta; aberturas abertas em `e`, `a`, `s`. SIL OFL 1.1. |
-| Atkinson Hyperlegible Next (opt-in) | Desenhada pelo *Braille Institute* para utilizadores com visão reduzida. Distingue glifos comummente confundidos (`I`, `l`, `1`; `O`, `0`). Bundled na extensão; appender `fmup-variables-atkinson.scss` à lista `theme:` para reverter o default. |
+| Tipografia Atkinson Hyperlegible Next (default desde a v1.6.0) | Desenhada pelo *Braille Institute* para utilizadores com visão reduzida. Distingue glifos comummente confundidos (`I`, `l`, `1`; `O`, `0`). SIL OFL 1.1. Usada em HTML, reveal.js, Typst e no modelo PowerPoint. |
+| Inter (alternativa) | Sans-serif de Rasmus Andersson, default entre a v1.3.0 e a v1.5.x. Continua bundled e fica na lista de fontes como fallback. |
 | `font-weight: 500` em links de prosa | Segunda dimensão de distinção além da cor (cumpre WCAG 1.4.1: cor não é único veículo). |
 | Sublinhado a `2.5px` em links | Reforço visual (preto em repouso, hover a amarelo); mantido mesmo em renderizadores monocromáticos. |
 | Foco visível: `2px solid #1A1A1A` + `box-shadow` amarelo | Cumpre WCAG 1.4.11 (contraste não-texto ≥ 3:1). Amarelo puro contra branco fica em 1.4:1 e falharia. |
@@ -50,5 +50,5 @@ Coisas que o tema NÃO pode fazer por quem escreve:
 
 - [WCAG 2.2](https://www.w3.org/TR/WCAG22/)
 - [WebAIM contrast checker](https://webaim.org/resources/contrastchecker/)
-- [Inter](https://rsms.me/inter/) - tipografia base do tema
-- [Atkinson Hyperlegible Next - Braille Institute](https://www.brailleinstitute.org/freefont) - alternativa opt-in para baixa visão
+- [Atkinson Hyperlegible Next - Braille Institute](https://www.brailleinstitute.org/freefont) - tipografia base do tema
+- [Inter](https://rsms.me/inter/) - alternativa na lista de fontes

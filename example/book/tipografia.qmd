@@ -1,28 +1,22 @@
 # Tipografia
 
-## Inter (default)
+## Atkinson Hyperlegible Next (default)
 
-Desde a v1.3.0 a família tipográfica principal é **Inter**, desenhada
-por Rasmus Andersson e adoptada como default por Microsoft, GitHub,
-Figma, Mozilla e dezenas de outras organizações. Sans-serif neutra,
-com eixo `opsz` de optical sizing, altura-x alta e aberturas abertas
-em `e`, `a`, `s` — optimizada para leitura em ecrãs de qualquer
-densidade.
+Desde a v1.6.0 a família tipográfica principal é **Atkinson
+Hyperlegible Next**, desenhada pelo Braille Institute para maximizar
+a legibilidade junto de leitores com baixa visão. As suas formas
+distintivas (o `g` aberto, o `Q` com cauda longa, o zero cortado, os
+algarismos com proporções diferenciadas) também são úteis em texto
+académico denso.
 
-Pesos disponíveis no payload bundled: 400 a 900 (variável). Todas com
-variante itálica.
+Pesos disponíveis no payload bundled: variável, com variante itálica.
 
-## Atkinson Hyperlegible Next (opt-in)
+## Inter (alternativa)
 
-Continua bundled como alternativa. Foi desenhada pelo Braille
-Institute para maximizar a legibilidade junto de leitores com baixa
-visão; as suas formas distintivas — o `g` aberto, o `Q` com cauda
-longa, os algarismos com proporções diferenciadas — também são úteis
-em texto académico denso.
-
-Para a activar num projecto, appender `fmup-variables-atkinson.scss`
-à lista `theme:` (HTML/reveal) ou definir `mainfont: "Atkinson
-Hyperlegible Next"` no front matter (Typst). Ver a página
+Inter, de Rasmus Andersson, foi o default entre a v1.3.0 e a v1.5.x.
+Continua bundled e fica na lista de fontes como alternativa. Para a
+usar num projecto, redefinir `$fmup-font-sans` (HTML/reveal) ou
+`mainfont: "Inter"` no front matter (Typst). Ver a página
 [Personalizar] da documentação.
 
 ## Geist Mono

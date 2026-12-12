@@ -8,10 +8,10 @@ description: "Como adicionar quarto-fmup a um projeto Quarto."
 - Quarto **>= 1.4**. Versões mais antigas não conhecem `theme:` com
   variantes `light:` / `dark:`.
 - Para PDF via Typst: nenhuma fonte precisa de ser instalada. A
-  extensão envia as TTFs estáticas do **Inter** + **Geist Mono** e
-  declara `font-paths: [fonts]` para que o Typst as encontre
-  automaticamente. Quem quiser usar **Atkinson Hyperlegible Next**
-  (opt-in) também tem as TTFs incluídas.
+  extensão envia as TTFs estáticas de **Atkinson Hyperlegible Next**
+  (default) e **Geist Mono** e declara `font-paths: [fonts]` para que
+  o Typst as encontre automaticamente. As TTFs da **Inter** também
+  estão incluídas.
 
 ## Adicionar ao projeto
 

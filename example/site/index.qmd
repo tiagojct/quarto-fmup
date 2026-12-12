@@ -10,9 +10,9 @@ Faculdade.
 
 ## Texto e ligações
 
-O corpo do texto é em [Inter](https://rsms.me/inter/), uma sans-serif
-optimizada para legibilidade em ecrãs e UIs. Atkinson Hyperlegible
-Next continua bundled como opt-in para contextos de baixa visão. As
+O corpo do texto é em [Atkinson Hyperlegible
+Next](https://www.brailleinstitute.org/freefont), a sans-serif do
+Braille Institute desenhada para leitores com baixa visão. As
 ligações apresentam sublinhado neutro em repouso e preenchimento a amarelo no
 _hover_.
 

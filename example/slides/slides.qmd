@@ -38,15 +38,14 @@ format:
 
 ## Tipografia
 
-Corpo em **Inter** (default), código em **Geist Mono**. Atkinson
-Hyperlegible Next continua bundled como opt-in para baixa visão.
+Corpo em **Atkinson Hyperlegible Next** (default), código em
+**Geist Mono**. Inter fica na lista como alternativa.
 
 A escolha tipográfica é a única decisão estética que se faz **antes** de
 desenhar slides. Tudo o resto deriva.
 
-Veja [Inter](https://rsms.me/inter/) ou
-[Atkinson Hyperlegible Next](https://www.brailleinstitute.org/freefont)
-para detalhes sobre cada desenho.
+Veja [Atkinson Hyperlegible Next](https://www.brailleinstitute.org/freefont)
+para detalhes sobre o desenho.
 
 ## Cabeçalhos
 

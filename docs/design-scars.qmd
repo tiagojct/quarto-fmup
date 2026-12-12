@@ -194,7 +194,7 @@ topo do ficheiro, abandona silenciosamente o resto. Resultado: as
 declarações `@font-face` nunca chegavam ao registo do browser e a
 fonte caía para o stack de fallback (system-ui). Em slides reveal, o
 sintoma era especialmente visível porque a tipografia institucional
-(na altura, Atkinson Hyperlegible Next; hoje Inter por default)
+(Atkinson Hyperlegible Next, na altura e de novo desde a v1.6.0)
 nunca apareceu.
 
 **Solução:** todos os comentários em `.css` em sintaxe `/* ... */`.
