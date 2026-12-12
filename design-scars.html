@@ -103,9 +103,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-14c32d91f698f7bc58213e0ac3b9c38c.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-d02b45ed9657df5b3c29b089064369fe.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-dbc4a823e1fa4f4e1607cd2a871b299a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-d02b45ed9657df5b3c29b089064369fe.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dbb26dc40f35737b5bf3ab49f7632b39.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f31d60ce3ee7f3f8b7ba64c67f900239.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-dbb26dc40f35737b5bf3ab49f7632b39.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -636,7 +636,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="b.-comments-in-.css-files-are-not-valid-browsers-bail." class="level2">
 <h2 class="anchored" data-anchor-id="b.-comments-in-.css-files-are-not-valid-browsers-bail.">7b. <code>//</code> comments in <code>.css</code> files are NOT valid; browsers bail.</h2>
-<p><strong>Problema:</strong> quando <code>fmup-fonts.scss</code> foi renomeado para <code>fmup-fonts.css</code> (para escapar ao analisador SCSS - ver scar #7), o header de comentários ficou em sintaxe SCSS (<code>// ...</code>). O parser CSS dos browsers não reconhece <code>//</code> como comentário; ao encontrar isto no topo do ficheiro, abandona silenciosamente o resto. Resultado: as declarações <code>@font-face</code> nunca chegavam ao registo do browser e a fonte caía para o stack de fallback (system-ui). Em slides reveal, o sintoma era especialmente visível porque a tipografia institucional (na altura, Atkinson Hyperlegible Next; hoje Inter por default) nunca apareceu.</p>
+<p><strong>Problema:</strong> quando <code>fmup-fonts.scss</code> foi renomeado para <code>fmup-fonts.css</code> (para escapar ao analisador SCSS - ver scar #7), o header de comentários ficou em sintaxe SCSS (<code>// ...</code>). O parser CSS dos browsers não reconhece <code>//</code> como comentário; ao encontrar isto no topo do ficheiro, abandona silenciosamente o resto. Resultado: as declarações <code>@font-face</code> nunca chegavam ao registo do browser e a fonte caía para o stack de fallback (system-ui). Em slides reveal, o sintoma era especialmente visível porque a tipografia institucional (Atkinson Hyperlegible Next, na altura e de novo desde a v1.6.0) nunca apareceu.</p>
 <p><strong>Solução:</strong> todos os comentários em <code>.css</code> em sintaxe <code>/* ... */</code>. Mesmo o comentário em multi-linha tem que abrir e fechar formalmente.</p>
 <p><strong>Não fazer:</strong> copiar/colar comentários SCSS para um ficheiro <code>.css</code>. Se o ficheiro acabar em <code>.css</code>, abrir cada comentário com <code>/*</code> e fechar com <code>*/</code>.</p>
 </section>

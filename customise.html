@@ -103,9 +103,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-14c32d91f698f7bc58213e0ac3b9c38c.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-d02b45ed9657df5b3c29b089064369fe.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-dbc4a823e1fa4f4e1607cd2a871b299a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-d02b45ed9657df5b3c29b089064369fe.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dbb26dc40f35737b5bf3ab49f7632b39.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f31d60ce3ee7f3f8b7ba64c67f900239.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-dbb26dc40f35737b5bf3ab49f7632b39.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -507,7 +507,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#substituir-um-partial" id="toc-substituir-um-partial" class="nav-link" data-scroll-target="#substituir-um-partial">Substituir um partial</a></li>
   <li><a href="#tipografia" id="toc-tipografia" class="nav-link" data-scroll-target="#tipografia">Tipografia</a></li>
   <li><a href="#paleta-dark" id="toc-paleta-dark" class="nav-link" data-scroll-target="#paleta-dark">Paleta dark</a></li>
-  <li><a href="#atkinson-hyperlegible-next-opt-in" id="toc-atkinson-hyperlegible-next-opt-in" class="nav-link" data-scroll-target="#atkinson-hyperlegible-next-opt-in">Atkinson Hyperlegible Next (opt-in)</a></li>
+  <li><a href="#atkinson-hyperlegible-next-default" id="toc-atkinson-hyperlegible-next-default" class="nav-link" data-scroll-target="#atkinson-hyperlegible-next-default">Atkinson Hyperlegible Next (default)</a></li>
   <li><a href="#imagem-open-graph" id="toc-imagem-open-graph" class="nav-link" data-scroll-target="#imagem-open-graph">Imagem Open Graph</a></li>
   <li><a href="#slides-em-dark-mode" id="toc-slides-em-dark-mode" class="nav-link" data-scroll-target="#slides-em-dark-mode">Slides em dark mode</a></li>
   <li><a href="#adicionar-logo" id="toc-adicionar-logo" class="nav-link" data-scroll-target="#adicionar-logo">Adicionar logo</a></li>
@@ -556,7 +556,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="va">$fmup-border-strong</span>:  <span class="cn">#B3BBC4</span> <span class="at">!default</span><span class="op">;</span></span>
 <span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="va">$fmup-danger</span>:         <span class="cn">#B91C1C</span> <span class="at">!default</span><span class="op">;</span></span>
 <span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="va">$fmup-font-sans</span>: <span class="st">"Inter"</span><span class="op">,</span> <span class="st">"Atkinson Hyperlegible Next"</span><span class="op">,</span> ...<span class="op">;</span></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="va">$fmup-font-sans</span>: <span class="st">"Atkinson Hyperlegible Next"</span><span class="op">,</span> <span class="st">"Atkinson Hyperlegible"</span><span class="op">,</span> <span class="st">"Inter"</span><span class="op">,</span> ...<span class="op">;</span></span>
 <span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="va">$fmup-font-mono</span>: <span class="st">"Geist Mono"</span><span class="op">,</span> ...<span class="op">;</span></span>
 <span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="va">$fmup-radius-sm</span>: <span class="dv">4</span><span class="dt">px</span> <span class="at">!default</span><span class="op">;</span></span>
@@ -602,7 +602,7 @@ Nota
 <p>Para trocar a fonte de corpo:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode scss code-with-copy"><code class="sourceCode scss"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="co">/*-- scss:defaults --*/</span></span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="va">$fmup-font-sans</span>: <span class="st">"IBM Plex Sans"</span><span class="op">,</span> <span class="dv">system-ui</span><span class="op">,</span> <span class="dv">sans-serif</span><span class="op">;</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Se a nova fonte não estiver no payload <code>fmup-fonts.css</code> (que inclui Inter, Atkinson Hyperlegible Next e Geist Mono), ligar via <code>include-in-header</code> do utilizador:</p>
+<p>Se a nova fonte não estiver no payload <code>fmup-fonts.css</code> (que inclui Atkinson Hyperlegible Next, Inter e Geist Mono), ligar via <code>include-in-header</code> do utilizador:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">format</span><span class="kw">:</span></span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">fmup-html</span><span class="kw">:</span></span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">include-in-header</span><span class="kw">:</span></span>
@@ -622,28 +622,17 @@ Nota
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a><span class="va">$fmup-bg</span>: <span class="cn">#000000</span><span class="op">;</span>       <span class="co">// preto puro em vez de #0E0E0E</span></span>
 <span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a><span class="va">$fmup-text</span>: <span class="cn">#FFFFFF</span><span class="op">;</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
-<section id="atkinson-hyperlegible-next-opt-in" class="level2">
-<h2 class="anchored" data-anchor-id="atkinson-hyperlegible-next-opt-in">Atkinson Hyperlegible Next (opt-in)</h2>
-<p>A partir da v1.3.0 a tipografia default é Inter. Para projectos que preferem <strong>Atkinson Hyperlegible Next</strong> (a fonte do Braille Institute desenhada para utilizadores com visão reduzida), substituir a lista <code>theme:</code> no <code>_quarto.yml</code> (incluir TODOS os ficheiros, com caminho completo — sobreposição do utilizador SUBSTITUI a lista da extensão, e os caminhos são resolvidos relativos à raiz do projecto):</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="fu">format</span><span class="kw">:</span></span>
-<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">fmup-html</span><span class="kw">:</span></span>
-<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">theme</span><span class="kw">:</span></span>
-<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="fu">light</span><span class="kw">:</span></span>
-<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a><span class="at">        </span><span class="kw">- </span><span class="at">default</span></span>
-<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a><span class="at">        </span><span class="kw">- </span><span class="at">_extensions/tiagojct/fmup/fmup.scss</span></span>
-<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a><span class="at">        </span><span class="kw">- </span><span class="at">_extensions/tiagojct/fmup/fmup-variables.scss</span></span>
-<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a><span class="at">        </span><span class="kw">- </span><span class="at">_extensions/tiagojct/fmup/fmup-variables-atkinson.scss</span></span>
-<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="fu">dark</span><span class="kw">:</span></span>
-<span id="cb9-10"><a href="#cb9-10" aria-hidden="true" tabindex="-1"></a><span class="at">        </span><span class="kw">- </span><span class="at">default</span></span>
-<span id="cb9-11"><a href="#cb9-11" aria-hidden="true" tabindex="-1"></a><span class="at">        </span><span class="kw">- </span><span class="at">_extensions/tiagojct/fmup/fmup.scss</span></span>
-<span id="cb9-12"><a href="#cb9-12" aria-hidden="true" tabindex="-1"></a><span class="at">        </span><span class="kw">- </span><span class="at">_extensions/tiagojct/fmup/fmup-variables-dark.scss</span></span>
-<span id="cb9-13"><a href="#cb9-13" aria-hidden="true" tabindex="-1"></a><span class="at">        </span><span class="kw">- </span><span class="at">_extensions/tiagojct/fmup/fmup-variables-atkinson.scss</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
-<p>O caminho <code>_extensions/tiagojct/fmup/</code> assume install canónico via <code>quarto add tiagojct/quarto-fmup</code>. Substituir <code>tiagojct</code> se a extensão estiver noutra <code>&lt;org&gt;</code>. O ficheiro <code>fmup-variables-atkinson.scss</code> contém apenas a redefinição do token <code>$fmup-font-sans</code> (sem <code>!default</code>, propositadamente, para ganhar em qualquer posição da lista); as TTFs e o payload base64 do Atkinson já estão bundled no extension, sem necessidade de resources adicionais.</p>
-<p>Para Typst (que não lê SCSS), a sobreposição equivalente vai no front matter:</p>
+<section id="atkinson-hyperlegible-next-default" class="level2">
+<h2 class="anchored" data-anchor-id="atkinson-hyperlegible-next-default">Atkinson Hyperlegible Next (default)</h2>
+<p>Desde a v1.6.0 a tipografia default é <strong>Atkinson Hyperlegible Next</strong>, a fonte do Braille Institute desenhada para utilizadores com visão reduzida, em todos os formatos (HTML, reveal.js, Typst e o modelo PowerPoint). Entre a v1.3.0 e a v1.5.x o default era Inter, e o ficheiro <code>fmup-variables-atkinson.scss</code> fazia a troca. Esse ficheiro continua na extensão para que os projectos que o listam em <code>theme:</code> continuem a renderizar, mas já não é preciso.</p>
+<p>Para voltar à Inter em HTML e reveal.js, usar o padrão da secção Tipografia:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode scss code-with-copy"><code class="sourceCode scss"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="co">/*-- scss:defaults --*/</span></span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="va">$fmup-font-sans</span>: <span class="st">"Inter"</span><span class="op">,</span> <span class="dv">system-ui</span><span class="op">,</span> <span class="dv">sans-serif</span><span class="op">;</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Para Typst (que não lê SCSS), a sobreposição vai no front matter:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="fu">format</span><span class="kw">:</span></span>
 <span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">fmup-typst</span><span class="kw">:</span></span>
-<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">mainfont</span><span class="kw">:</span><span class="at"> </span><span class="st">"Atkinson Hyperlegible Next"</span></span>
-<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">sansfont</span><span class="kw">:</span><span class="at"> </span><span class="st">"Atkinson Hyperlegible Next"</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">mainfont</span><span class="kw">:</span><span class="at"> </span><span class="st">"Inter"</span></span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">sansfont</span><span class="kw">:</span><span class="at"> </span><span class="st">"Inter"</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="imagem-open-graph" class="level2">
 <h2 class="anchored" data-anchor-id="imagem-open-graph">Imagem Open Graph</h2>
